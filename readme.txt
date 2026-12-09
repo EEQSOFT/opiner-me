@@ -5,7 +5,7 @@ Author URI: https://opiner.me
 Contributors: eeqsoft
 Tags: rating, star-rating, reviews, review-form, json-ld
 Requires at least: 6.0
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 8.0
 Stable tag: 1.3.0
 License: GPLv2 or later
@@ -160,7 +160,7 @@ Opiner Me is optimized for speed and minimal footprint:
 * Initial release with opinion form, star rating, review list, JSON‑LD schema, SpamGuard, and shortcode support.
 
 == Compatibility ==
-* Tested with WordPress 6.0‑7.1.
+* Tested with WordPress 6.0‑7.2.
 * Requires PHP 8.0 or higher.
 * Works with any theme.
 * Compatible with Classic Editor and Gutenberg.
